@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phive xmlns="https://phar.io/phive">
+  <phar name="arokettu/php-encryptor" version="*" installed="1.2.3" location="./tools/encryptor" copy="false"/>
+  <phar name="arokettu/torrent-file-cli" version="*" installed="1.5.0-patch1" location="./tools/torrent-file-cli" copy="false"/>
+</phive>
